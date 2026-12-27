@@ -1,0 +1,1 @@
+/usr/lib/udev/rules.d/40-usb_modeswitch.rules.ev3dev sed -e 's/^SUBSYSTEM!="usb", ACTION!="add",, GOTO=/SUBSYSTEM!="usb", GOTO=/'

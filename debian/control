@@ -1,7 +1,7 @@
 Source: ev3dev-rules
 Priority: optional
 Maintainer: David Lechner <david@lechnology.com>
-Build-Depends: debhelper-compat (= 13)
+Build-Depends: debhelper-compat (= 13), config-package-dev (>= 5.0), usb-modeswitch-data
 Standards-Version: 4.7.2
 Rules-Requires-Root: no
 Section: kernel
@@ -11,6 +11,10 @@ Vcs-Browser: https://github.com/ev3dev/ev3dev-rules
 
 Package: ev3dev-rules
 Architecture: linux-any
-Depends: ${misc:Depends}, ${shlibs:Depends}
+Depends: ${misc:Depends}, ${shlibs:Depends}, usb-modeswitch-data
+Provides: ${diverted-files}
+Conflicts: ${diverted-files}
 Description: Udev rules for ev3dev drivers
  Provides udev rules for setting permissions for the ev3dev driver stack.
+ .
+ Also makes udev skip the usb-modeswitch rules for devices that are not on USB.

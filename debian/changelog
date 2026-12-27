@@ -1,3 +1,10 @@
+ev3dev-rules (5) trixie; urgency=medium
+
+  * Skip the usb-modeswitch rules for devices that are not on USB. This makes
+    the startup of the EV3 about 2.5 seconds of CPU time shorter.
+
+ -- David Lechner <david@lechnology.com>  Sun, 27 Dec 2026 16:54:15 -0600
+
 ev3dev-rules (4) trixie; urgency=medium
 
   [ Project516 ]

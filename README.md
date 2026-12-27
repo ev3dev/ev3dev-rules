@@ -1,8 +1,9 @@
 ev3dev-rules
 ============
 
-This package provides udev rules used by the ev3dev driver stack. The ev3dev
-driver stack is included in the kernels distributed at http://www.ev3dev.org
-or from the [ev3dev DKMS package].
+Debian package that provides udev rules for the ev3dev drivers. The drivers are
+part of the ev3dev kernels.
 
-[ev3dev DKMS package]: https://github.com/ev3dev/lego-linux-drivers-dkms
+The rules let members of the `ev3dev` group use motors, sensors, ports and LEDs
+without being root. They use a small program, `ev3dev-permissions`, because
+starting several programs for each device is slow on the EV3.
